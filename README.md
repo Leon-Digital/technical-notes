@@ -7,7 +7,8 @@ Technical notes, reproducible findings, and lessons learned from open-source dev
 | Date | Topic |
 | --- | --- |
 | 2026-12-16 | [Validating systemd service shutdown across process groups](systemd/2026-12-16-service-shutdown.md) |
+| 2026-12-17 | [A correction is not a regression test — Evidence-based evaluation of long-running AI assistants](ai-agents/2026-12-17-correction-is-not-a-regression-test.md) |
 
 ## Approach
 
-Reports distinguish observed results from expectations and state the test environment, evidence and limitations. Development and reporting are AI-assisted; actual test execution and local evidence review are identified in each report. Internal identifiers, private data and credentials are excluded from public reports. Known behavior is not presented as a newly discovered defect.
+Reports distinguish observed results from expectations and state the test environment, evidence and limitations. Development and reporting are AI-assisted; actual test execution and local evidence review are identified in each report. Internal identifiers, private data and credentials are excluded from public reports. Known behavior is not presented as a newly discovered defect. Methodology notes distinguish proposed practices and illustrative examples from measured outcomes.
