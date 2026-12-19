@@ -8,6 +8,7 @@ Technical notes, reproducible findings, and lessons learned from open-source dev
 | --- | --- |
 | 2026-12-16 | [Validating systemd service shutdown across process groups](systemd/2026-12-16-service-shutdown.md) |
 | 2026-12-17 | [A correction is not a regression test — Evidence-based evaluation of long-running AI assistants](ai-agents/2026-12-17-correction-is-not-a-regression-test.md) |
+| 2026-12-19 | [HTTP success is not a validated AI answer](ai-agents/2026-12-19-http-success-is-not-a-validated-answer.md) |
 
 ## Approach
 
